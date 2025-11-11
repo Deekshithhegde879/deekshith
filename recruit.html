@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Company Profile - Recruit CRM</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3b82f6",
+              "background-light": "#f8fafc",
+              "background-dark": "#0f172a",
+            },
+            fontFamily: {
+              display: ["Poppins", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .material-icons, .material-icons-outlined {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen">
+<aside class="w-16 bg-[#1e293b] flex flex-col items-center py-4 space-y-6 flex-shrink-0">
+<div class="text-blue-500 text-3xl font-bold">r</div>
+<nav class="flex flex-col items-center space-y-4 flex-grow">
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">apps</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">people_outline</span>
+</a>
+<a class="p-2 rounded-lg bg-blue-600 text-white" href="#">
+<span class="material-icons-outlined">business</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">folder_open</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">work_outline</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">mail_outline</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">event_note</span>
+</a>
+</nav>
+<div class="flex flex-col items-center space-y-4">
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">attach_money</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">bar_chart</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">description</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">settings</span>
+</a>
+<a class="p-2 rounded-lg text-gray-400 hover:bg-gray-700 hover:text-white" href="#">
+<span class="material-icons-outlined">chevron_right</span>
+</a>
+</div>
+</aside>
+<div class="flex-1 flex flex-col overflow-hidden">
+<header class="bg-white dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 px-6 py-3 flex items-center justify-between flex-shrink-0">
+<div class="flex items-center w-1/3">
+<div class="relative">
+<span class="material-icons-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="bg-slate-100 dark:bg-slate-700 border-none rounded-md pl-10 pr-4 py-2 text-sm text-slate-700 dark:text-slate-300 placeholder-slate-400 dark:placeholder-slate-500 w-full focus:ring-2 focus:ring-primary" placeholder="Search By Name, Job, Email &amp; LinkedIn URL" type="text"/>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<button class="flex items-center space-x-2 px-4 py-2 text-sm font-medium text-primary bg-blue-100 dark:bg-blue-900/50 dark:text-blue-300 rounded-md hover:bg-blue-200 dark:hover:bg-blue-900">
+<span class="material-icons-outlined">slideshow</span>
+<span>Book a Demo</span>
+</button>
+<button class="text-white bg-blue-600 hover:bg-blue-700 rounded-md p-2">
+<span class="material-icons-outlined">add</span>
+</button>
+<button class="flex items-center space-x-2 px-4 py-2 text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 rounded-md">
+<span class="material-icons-outlined">workspace_premium</span>
+<span>Upgrade Your Account</span>
+</button>
+<div class="flex items-center space-x-1 border-l border-slate-200 dark:border-slate-700 ml-2 pl-4">
+<button class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-icons-outlined">help_outline</span>
+</button>
+<button class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-icons-outlined">email</span>
+</button>
+<button class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-icons-outlined">notifications</span>
+</button>
+<button class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-icons-outlined">chat_bubble_outline</span>
+</button>
+<button class="flex items-center space-x-2">
+<img alt="User avatar" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLg5W1EIFtJiAA7b1isi2JSiVUMmjysIbDNF-qmaM8xj-aR8gS7DqlVJ-j4AHb6Y6KgdKkqYddiGKEtLnaZL3NLZOoSjYccLyevfgXRGAuALWNH0PL6RPiwRDCU7Vd6_ZjTfYO0C_UyMCFiRxh86DOqwcIJzEBmboBUBiLk4tXu7pQ9PTMm9evHlA8wBK77AIJYh5IeWhfPEk957BM4svUx_FsIdmGA-iE9evtut5yBoDKwMI6Q-5xhvunClC-03-WQRaHTWMT584"/>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto p-6">
+<div class="flex flex-col lg:flex-row gap-6">
+<div class="w-full lg:w-[70%] space-y-6">
+<div class="bg-white dark:bg-slate-800 p-6 rounded-lg shadow-sm">
+<div class="flex items-center space-x-4 mb-4">
+<img alt="Netflix logo" class="h-12" src="netflixlogo.jpg"/>
+<div>
+<h1 class="text-2xl font-bold text-slate-800 dark:text-slate-100">Netflix, Inc.</h1>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex items-center">
+<span class="material-icons-outlined text-base mr-1">location_on</span>
+                                    Los Gatos, California
+                                </p>
+</div>
+<div class="flex items-center space-x-2 ml-auto">
+<a class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700" href="#"><svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg></a>
+<a class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700" href="#"><span class="material-icons-outlined">link</span></a>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-xs font-medium bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300 px-2.5 py-1 rounded-full">Client</span>
+<span class="text-xs font-medium bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300 px-2.5 py-1 rounded-full">Partner</span>
+<span class="text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300 px-2.5 py-1 rounded-full">Entertainment Industry</span>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-sm">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+<div><p class="text-slate-500 dark:text-slate-400">About Company</p><p class="text-slate-700 dark:text-slate-200 font-medium">Global streaming entertainment service.</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Website</p><p class="text-primary font-medium">netflix.com</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Industry</p><p class="text-slate-700 dark:text-slate-200 font-medium">Entertainment</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">State</p><p class="text-slate-700 dark:text-slate-200 font-medium">California</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Postal Code</p><p class="text-slate-700 dark:text-slate-200 font-medium">95032</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Full Address</p><p class="text-slate-700 dark:text-slate-200 font-medium">100 Winchester Circle, Los Gatos</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Locality</p><p class="text-slate-700 dark:text-slate-200 font-medium">Los Gatos</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Country</p><p class="text-slate-700 dark:text-slate-200 font-medium">United States of America</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">LinkedIn Company ID</p><p class="text-slate-700 dark:text-slate-200 font-medium">165158</p></div>
+<div><p class="text-slate-500 dark:text-slate-400">Indeed Opted Out</p><p class="text-slate-700 dark:text-slate-200 font-medium">No</p></div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 py-2 px-4 rounded-lg shadow-sm border-t border-slate-200 dark:border-slate-700 flex items-center justify-start space-x-4">
+<button class="text-sm font-medium text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 flex items-center space-x-1">
+<span class="material-icons-outlined text-base">call</span><span>Log Call</span>
+</button>
+<button class="text-sm font-medium text-green-600 dark:text-green-400 hover:text-green-800 dark:hover:text-green-300 flex items-center space-x-1">
+<span class="material-icons-outlined text-base">add</span><span>Add Job</span>
+</button>
+<button class="text-sm font-medium text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 flex items-center space-x-1">
+<span class="material-icons-outlined text-base">person_add</span><span>Add Contact</span>
+</button>
+<button class="text-sm font-medium text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 flex items-center space-x-1">
+<span class="material-icons-outlined text-base">email</span><span>Send Email</span>
+</button>
+</div>
+<div>
+<div class="border-b border-slate-200 dark:border-slate-700">
+<nav aria-label="Tabs" class="-mb-px flex space-x-6 text-sm font-medium">
+<a class="whitespace-nowrap py-3 px-1 border-b-2 font-semibold border-primary text-primary" href="#">Overview</a>
+<a class="whitespace-nowrap py-3 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600" href="#">Jobs</a>
+<a class="whitespace-nowrap py-3 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600" href="#">Hotlists</a>
+<a class="whitespace-nowrap py-3 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600" href="#">Related Deals</a>
+<a class="whitespace-nowrap py-3 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600" href="#">Related Emails</a>
+<a class="whitespace-nowrap py-3 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600" href="#">Candidates Pitched</a>
+<a class="whitespace-nowrap py-3 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:border-slate-300 dark:hover:border-slate-600" href="#">Candidates Employed</a>
+</nav>
+</div>
+<div class="py-6">
+<div class="space-y-6">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-sm">
+<p class="text-sm text-slate-500 dark:text-slate-400">Open Jobs</p>
+<p class="text-2xl font-bold text-slate-800 dark:text-slate-100">12</p>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-sm">
+<p class="text-sm text-slate-500 dark:text-slate-400">Active Candidates</p>
+<p class="text-2xl font-bold text-slate-800 dark:text-slate-100">87</p>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-sm">
+<p class="text-sm text-slate-500 dark:text-slate-400">Last Contacted</p>
+<p class="text-xl font-semibold text-slate-800 dark:text-slate-100">2 days ago</p>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-lg shadow-sm">
+<h3 class="font-semibold text-slate-800 dark:text-slate-100 mb-4">Latest Activities</h3>
+<div class="space-y-4">
+<div class="flex items-start space-x-3">
+<div class="bg-blue-100 dark:bg-blue-900/50 p-2 rounded-full"><span class="material-icons-outlined text-blue-600 dark:text-blue-400">call</span></div>
+<div>
+<p class="text-sm text-slate-800 dark:text-slate-200"><span class="font-medium">Akshay</span> logged an outgoing call.</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Yesterday at 4:15 PM</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<div class="bg-green-100 dark:bg-green-900/50 p-2 rounded-full"><span class="material-icons-outlined text-green-600 dark:text-green-400">add</span></div>
+<div>
+<p class="text-sm text-slate-800 dark:text-slate-200">New job added: <span class="font-medium">Senior Software Engineer</span>.</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">3 days ago</p>
+</div>
+</div>
+<div class="flex items-start space-x-3">
+<div class="bg-yellow-100 dark:bg-yellow-900/50 p-2 rounded-full"><span class="material-icons-outlined text-yellow-600 dark:text-yellow-400">task_alt</span></div>
+<div>
+<p class="text-sm text-slate-800 dark:text-slate-200">Task completed: <span class="font-medium">Follow up with hiring manager</span>.</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">4 days ago</p>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+<button class="w-full text-center text-sm font-medium text-primary hover:underline">View Full Activity Feed</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<aside class="w-full lg:w-[30%] bg-white dark:bg-slate-800 rounded-lg shadow-sm h-fit">
+<div class="p-4 border-b border-slate-200 dark:border-slate-700">
+<div class="flex space-x-4 text-sm font-medium">
+<a class="text-primary border-b-2 border-primary pb-2" href="#">All (2)</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 pb-2" href="#">Notes &amp; Calls (2)</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 pb-2" href="#">Tasks (0)</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 pb-2" href="#">Meetings (0)</a>
+</div>
+</div>
+<div class="p-4 border-b border-slate-200 dark:border-slate-700 flex items-center space-x-2">
+<div class="relative flex-grow">
+<span class="material-icons-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-base">search</span>
+<input class="w-full bg-slate-100 dark:bg-slate-700 border-none rounded-md pl-9 pr-4 py-1.5 text-sm text-slate-700 dark:text-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-primary" placeholder="Search in Note, Call Log, Task, Meeting" type="text"/>
+</div>
+<button class="flex items-center space-x-1 px-3 py-1.5 text-sm font-medium text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 rounded-md border border-slate-200 dark:border-slate-600">
+<span class="material-icons-outlined text-base">filter_list</span>
+<span>Filter</span>
+</button>
+</div>
+<div class="p-4 space-y-4">
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<div class="flex items-center space-x-2">
+<span class="material-icons-outlined text-blue-500 text-xl">call</span>
+<span class="font-semibold text-sm text-slate-800 dark:text-slate-100">Outgoing Call</span>
+</div>
+<button class="text-slate-400 hover:text-slate-600"><span class="material-icons-outlined text-base">more_horiz</span></button>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400">Call Outcome: Not available | Call Duration: 00:00</p>
+<p class="text-sm text-slate-700 dark:text-slate-300">Sample Call Log Record</p>
+<div class="flex justify-between items-center pt-2">
+<p class="text-xs text-slate-500 dark:text-slate-400">Deekshith created a call log</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Aug 22, 2025, 6:30 PM</p>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-700"/>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<div class="flex items-center space-x-2">
+<span class="material-icons-outlined text-green-500 text-xl">description</span>
+<span class="font-semibold text-sm text-slate-800 dark:text-slate-100">Note</span>
+</div>
+<button class="text-slate-400 hover:text-slate-600"><span class="material-icons-outlined text-base">more_horiz</span></button>
+</div>
+<p class="text-sm text-slate-700 dark:text-slate-300">This is a sample note for the company</p>
+<div class="flex justify-between items-center pt-2">
+<p class="text-xs text-slate-500 dark:text-slate-400">Deekshith left a note</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Aug 22, 2025, 6:46 PM</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
